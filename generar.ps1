@@ -69,6 +69,18 @@ $apps = @(
       'El nombre de la empresa, el responsable, las notas y el logo que escribes se guardan solo en tu teléfono.',
       'Cuando compartes una foto o un informe, tú eliges con qué app hacerlo.'
     )
+  },
+  @{
+    slug = 'fotos-pro'; icono = 'fotos_pro'; nombre = 'Fotos Pro'
+    lema = 'Aprende a tomar fotos como un profesional con la cámara de tu teléfono.'
+    puntos = @('Más de 150 fotos reales con su configuración', 'Pasos para Android y iPhone', 'Ideas para editar tus fotos')
+    datos = @(
+      'La app <b>no usa tu cámara, tu galería ni tu ubicación</b>. Solo te muestra fotos de ejemplo y te explica cómo lograrlas con tu propio teléfono.',
+      'Las fotos de ejemplo vienen dentro de la app y se usan con permiso de su autor y de las personas que aparecen en ellas.',
+      'Tus favoritos y el tipo de teléfono que eliges (Android o iPhone) se guardan <b>solo en tu teléfono</b>. No tenemos servidores ni cuentas de usuario.',
+      'La app usa la hora de tu teléfono solo para sugerirte fotos del momento del día (día, tarde o noche); no la envía a ningún lado.',
+      'Si copias una de las ideas de texto para ChatGPT o Gemini, tú decides dónde pegarla. Lo que hagas en esas apps se rige por sus propias políticas de privacidad.'
+    )
   }
 )
 
