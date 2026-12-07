@@ -64,7 +64,7 @@ $apps = @(
     datos = @(
       'Usa la <b>cámara</b> para tomar fotos y tu <b>ubicación precisa (GPS)</b> solo mientras la app está abierta, para imprimir en la foto la dirección, las coordenadas, la altitud y el mapa. La app no rastrea tu ubicación en segundo plano.',
       'La fecha y la hora que se imprimen son las del reloj de tu teléfono.',
-      'Para mostrar la dirección, la app usa el servicio de direcciones de tu teléfono (Google en Android, Apple en iPhone). Para el mini mapa descarga imágenes de mapa de OpenStreetMap, y para el clima consulta al Instituto Meteorológico de Noruega (MET Norway). A estos servicios solo se envían las coordenadas aproximadas del lugar; nunca tu nombre ni tus fotos.',
+      'Para mostrar la dirección, la app usa el servicio de direcciones de tu teléfono (Google en Android, Apple en iPhone). Para el mini mapa descarga una imagen de mapa de <b>Mapbox</b> (con datos de OpenStreetMap) solo la primera vez que tomas una foto en un lugar nuevo, y la guarda en tu teléfono; para el clima consulta al Instituto Meteorológico de Noruega (MET Norway). A estos servicios solo se envían las coordenadas aproximadas del lugar; nunca tu nombre ni tus fotos.',
       'Las fotos se guardan en la galería de tu teléfono y una copia en la carpeta privada de la app para el historial y los informes PDF. No se suben a ningún servidor.',
       'El nombre de la empresa, el responsable, las notas y el logo que escribes se guardan solo en tu teléfono.',
       'Cuando compartes una foto o un informe, tú eliges con qué app hacerlo.'
